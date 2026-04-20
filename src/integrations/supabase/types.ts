@@ -14,7 +14,84 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      app_settings: {
+        Row: {
+          key: string
+          updated_at: string
+          value: string
+        }
+        Insert: {
+          key: string
+          updated_at?: string
+          value: string
+        }
+        Update: {
+          key?: string
+          updated_at?: string
+          value?: string
+        }
+        Relationships: []
+      }
+      products: {
+        Row: {
+          base_quantity: string | null
+          category: Database["public"]["Enums"]["product_category"]
+          created_at: string
+          description: string | null
+          g_order_price: number
+          g_order_qty: number
+          id: string
+          image_url: string | null
+          is_bestseller: boolean
+          m_order_price: number
+          m_order_qty: number
+          main_compounds: string | null
+          min_order_price: number
+          min_order_qty: number
+          name: string
+          sort_order: number
+          updated_at: string
+        }
+        Insert: {
+          base_quantity?: string | null
+          category: Database["public"]["Enums"]["product_category"]
+          created_at?: string
+          description?: string | null
+          g_order_price?: number
+          g_order_qty?: number
+          id?: string
+          image_url?: string | null
+          is_bestseller?: boolean
+          m_order_price?: number
+          m_order_qty?: number
+          main_compounds?: string | null
+          min_order_price?: number
+          min_order_qty?: number
+          name: string
+          sort_order?: number
+          updated_at?: string
+        }
+        Update: {
+          base_quantity?: string | null
+          category?: Database["public"]["Enums"]["product_category"]
+          created_at?: string
+          description?: string | null
+          g_order_price?: number
+          g_order_qty?: number
+          id?: string
+          image_url?: string | null
+          is_bestseller?: boolean
+          m_order_price?: number
+          m_order_qty?: number
+          main_compounds?: string | null
+          min_order_price?: number
+          min_order_qty?: number
+          name?: string
+          sort_order?: number
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -23,7 +100,7 @@ export type Database = {
       [_ in never]: never
     }
     Enums: {
-      [_ in never]: never
+      product_category: "cosmeticos" | "nutraceuticos" | "ultra_fitoterapicos"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +227,8 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      product_category: ["cosmeticos", "nutraceuticos", "ultra_fitoterapicos"],
+    },
   },
 } as const
