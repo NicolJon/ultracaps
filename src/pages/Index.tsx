@@ -3,7 +3,7 @@ import { Footer } from "@/components/Footer";
 import { ProductGrid } from "@/components/ProductGrid";
 import { useProducts } from "@/hooks/useProducts";
 import { NavLink } from "react-router-dom";
-import { ArrowRight, Leaf, Sparkles, FlaskConical } from "lucide-react";
+import { Leaf, Sparkles, FlaskConical } from "lucide-react";
 
 const categories = [
   {
@@ -39,11 +39,11 @@ const Index = () => {
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-muted-foreground mb-6">
               <span className="w-8 h-px bg-primary" />
-              Catálogo Vitalis
+              Catálogo ULTRACAPS
             </span>
-            <h1 className="font-display text-5xl md:text-7xl font-semibold leading-[1.05] tracking-tight">
+            <h1 className="font-serif text-5xl md:text-7xl font-normal leading-[1.05] tracking-tight">
               Suplementos formulados com{" "}
-              <span className="text-gradient-brand">precisão e cuidado</span>.
+              <span className="text-gradient-brand italic">precisão e cuidado</span>.
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
               Linhas completas em cosméticos, nutracêuticos e fitoterápicos.
@@ -62,9 +62,8 @@ const Index = () => {
                 <div className="w-12 h-12 rounded-2xl gradient-brand flex items-center justify-center text-primary-foreground mb-5">
                   <Icon className="w-5 h-5" />
                 </div>
-                <div className="flex items-center justify-between">
+                <div>
                   <h3 className="font-display text-xl font-semibold">{label}</h3>
-                  <ArrowRight className="w-4 h-4 text-muted-foreground transition-smooth group-hover:translate-x-1 group-hover:text-primary" />
                 </div>
                 <p className="mt-1 text-sm text-muted-foreground">{desc}</p>
               </NavLink>
