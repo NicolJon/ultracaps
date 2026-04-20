@@ -3,7 +3,7 @@ import { Footer } from "@/components/Footer";
 import { ProductGrid } from "@/components/ProductGrid";
 import { useProducts } from "@/hooks/useProducts";
 import { NavLink } from "react-router-dom";
-import { ArrowRight, Leaf, Sparkles, FlaskConical } from "lucide-react";
+import { Leaf, Sparkles, FlaskConical } from "lucide-react";
 
 const categories = [
   {
