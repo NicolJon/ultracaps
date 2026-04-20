@@ -66,6 +66,7 @@ export default {
       fontFamily: {
         display: ["'Fraunces'", "'Playfair Display'", "serif"],
         serif: ["'Libre Baskerville'", "Georgia", "serif"],
+        brand: ["'Nunito'", "system-ui", "sans-serif"],
         sans: ["'Inter'", "system-ui", "sans-serif"],
       },
       keyframes: {
