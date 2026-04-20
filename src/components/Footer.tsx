@@ -8,7 +8,7 @@ export const Footer = () => (
         Catálogo interativo de suplementos. Quantidades e valores podem ser ajustados pelo administrador a qualquer momento.
       </p>
       <p className="text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Vitalis
+        © {new Date().getFullYear()} ULTRACAPS
       </p>
     </div>
   </footer>

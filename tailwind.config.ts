@@ -65,6 +65,7 @@ export default {
       },
       fontFamily: {
         display: ["'Fraunces'", "'Playfair Display'", "serif"],
+        serif: ["'Libre Baskerville'", "Georgia", "serif"],
         sans: ["'Inter'", "system-ui", "sans-serif"],
       },
       keyframes: {
