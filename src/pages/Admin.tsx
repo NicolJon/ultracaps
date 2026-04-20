@@ -12,6 +12,7 @@ import { CATEGORY_LABELS, Product, formatBRL } from "@/lib/products";
 import { toast } from "sonner";
 import { Pencil, Plus, Trash2, Lock, LogOut, Star } from "lucide-react";
 import { ProductFormDialog } from "@/components/admin/ProductFormDialog";
+import { ImportExportCard } from "@/components/admin/ImportExportCard";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -117,6 +118,8 @@ const Admin = () => {
             </Button>
           </div>
         </div>
+
+        <ImportExportCard products={products} onImported={refetch} />
 
         <SettingsCard />
 
