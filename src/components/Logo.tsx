@@ -18,11 +18,8 @@ export const Logo = ({ size = 40, className = "", showWordmark = true }: LogoPro
     />
     {showWordmark && (
       <div className="leading-none">
-        <div className="font-display text-2xl font-semibold tracking-tight text-foreground">
-          ULTRACAPS
-        </div>
-        <div className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mt-1">
-          Suplementos
+        <div className="font-brand text-2xl font-extrabold tracking-tight text-primary">
+          UltraCaps
         </div>
       </div>
     )}
